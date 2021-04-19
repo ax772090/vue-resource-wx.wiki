@@ -59,7 +59,7 @@ export function observe(data){
 ```
 
 ### vue中数组的响应式
-   + 需要对传入的data进行数组判断，如果是数组，那么就对数组的七个方法进行重写，然后遍历进行`observe`
+   1.  需要对传入的data进行数组判断，如果是数组，那么就对数组的七个方法进行重写，然后遍历进行`observe`
 
     ```js
     import {arrayMethods} from './array.js'
@@ -91,7 +91,7 @@ export function observe(data){
     }
     ```
 
-   +  在`array.js`里面单独对数组进行处理
+   2. 在`array.js`里面单独对数组进行处理
 
     ```js
     // 这里需要重写数组的7个方法，push pop unshift shift reverse sort splice,会导致原数组本身方式变化
